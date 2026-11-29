@@ -43,3 +43,16 @@
 ## 限制
 
 本轮仅记录研究线索。除上游自述外，尚未逐项复核固定提交许可证、传递依赖、无障碍或性能，不代表产品采用、生产安全认证或第三方授权完成。
+
+## 增量研究：拓扑、产品宣传及更多免费资源（2026-11-29）
+
+| 资源 | 用途 | 采用限制 |
+|---|---|---|
+| [React Flow](https://reactflow.dev/) | 可交互节点、边、拓扑和工作流画布；适合网络/设备关系可视化原型 | 官方标称 MIT；Pro 模板另查；不把前端图形当作实际网络或消防拓扑证据 |
+| [Tabler Icons](https://github.com/tabler/tabler-icons) | 统一工业、网络、设备及通用 SVG 图标 | 上游标称 MIT；统一图标尺寸和语义，保留许可 |
+| [Preline](https://github.com/htmlstreamofficial/preline) | Tailwind 后台和表单备选 | MIT 与 Fair Use 条款均需核对；不与现有组件库重复引入 |
+| [Screenshot Studio](https://github.com/opennookorg/screenshot-studio) | 产品截图、设备框、宣传图及动图 | 上游自述免费开源；固定版本许可和数据流待核对，优先本地/自托管合成素材 |
+| [Shotcandy](https://shotcandy.app/about/) | 产品截图、社交宣传图、代码截图 | 官方自述浏览器端免费开源；敏感内容不上第三方服务，验证许可及数据流 |
+| [Appsmith](https://github.com/appsmithorg/appsmith) / [ToolJet](https://github.com/ToolJet/ToolJet) | 内部低代码工具原型 | 仅研究候选，社区/企业功能与许可证分别检查；不直接连接生产工业网络或数据库 |
+
+补充 ReUI：官方文档 https://reui.io/docs 区分免费组件、Pro blocks/icons 和需登录的免费 MCP。任何 MCP 连接均需单独授权和权限检查。以上仍是未安装、未集成的候选。
